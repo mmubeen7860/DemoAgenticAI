@@ -1,7 +1,11 @@
 import json
 import requests
 import streamlit as st
-BACKEND_STREAM_URL = "http://127.0.0.1:8000/stream"
+import os
+BACKEND_STREAM_URL = os.getenv(
+    "BACKEND_STREAM_URL",
+    "http://127.0.0.1:8000/stream",
+)
 st.set_page_config(page_title="Live AI Chat Stream", layout="centered")
 st.title("Live AI Chat Stream")
 st.write("Ask a question and watch the response stream from a FastAPI backend using SSE.")
