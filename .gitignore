@@ -1,0 +1,22 @@
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+
+# VS Code
+.vscode/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
